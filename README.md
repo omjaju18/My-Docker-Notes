@@ -60,3 +60,5 @@ Feel free to contribute by adding more examples, improving explanations, or upda
 ---
 
 🌟 **Star this repo** if you found it useful! Happy Dockering! 🐳
+
+Preparing for interviews? See [Docker interview questions](https://store.omjaju.com/interview-questions/docker/) by [omjaju.com](https://omjaju.com/).
